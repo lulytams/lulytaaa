@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lulyta Milasari | Customer Experience & Quality Assurance Professional</title>
+    <meta name="description" content="Customer Experience professional with 3+ years in e-commerce and expertise in quality evaluation. Open to opportunities in Customer Service, Operations, Quality Assurance, and related fields.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1e40af;
+            --primary-light: #3b82f6;
+            --accent: #f59e0b;
+            --accent-light: #fbbf24;
+            --text-dark: #1f2937;
+            --text-medium: #4b5563;
+            --text-light: #6b7280;
+            --bg-main: #ffffff;
+            --bg-section: #f9fafb;
+            --bg-card: #ffffff;
+            --border: #e5e7eb;
+            --success: #10b981;
+            --font-main: 'Inter', sans-serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-main);
+            color: var(--text-dark);
+            background: var(--bg-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1.25rem 0;
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: var(--text-medium);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 8rem 2rem 4rem;
+            background: linear-gradient(135deg, #EEF2FF 0%, #F9FAFB 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -15%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+        }
+        
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--success);
+            color: white;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.6s ease-out;
+        }
+        
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: white;
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.2); }
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+            animation: fadeInUp 0.6s ease-out 0.2s both;
+        }
+        
+        .hero h1 .highlight {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-medium);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+            animation: fadeInUp 0.6s ease-out 0.4s both;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+            animation: fadeInUp 0.6s ease-out 0.6s both;
+        }
+        
+        .tag {
+            padding: 0.5rem 1rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-medium);
+        }
+        
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.6s ease-out 0.8s both;
+        }
+        
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
+        }
+        
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(37, 99, 235, 0.4);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .section-label {
+            display: inline-block;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.875rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+        
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+        
+        .section-description {
+            font-size: 1.1rem;
+            color: var(--text-medium);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        
+        /* Stats Section */
+        #stats {
+            background: var(--bg-section);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .stat-card {
+            background: var(--bg-card);
+            padding: 2.5rem;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            color: var(--text-medium);
+            font-weight: 500;
+        }
+        
+        /* Experience Section */
+        .experience-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .tab-btn {
+            padding: 0.75rem 1.5rem;
+            background: var(--bg-card);
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            font-weight: 600;
+            color: var(--text-medium);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .tab-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+        
+        .tab-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+        }
+        
+        .experience-content {
+            display: none;
+        }
+        
+        .experience-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 3rem;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, var(--primary), var(--primary-light));
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            padding-left: 2rem;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3.5rem;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: var(--primary);
+            border: 4px solid var(--bg-main);
+            border-radius: 50%;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+        }
+        
+        .timeline-card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+        
+        .timeline-card:hover {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transform: translateX(10px);
+        }
+        
+        .timeline-period {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .timeline-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+        
+        .timeline-company {
+            color: var(--text-medium);
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+        
+        .timeline-description ul {
+            margin-top: 1rem;
+            padding-left: 1.5rem;
+            color: var(--text-medium);
+            line-height: 1.8;
+        }
+        
+        .timeline-description li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .timeline-description strong {
+            color: var(--text-dark);
+        }
+        
+        /* Skills Section */
+        #skills {
+            background: var(--bg-section);
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .skill-category {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid var(--border);
+        }
+        
+        .skill-category h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .skill-category-icon {
+            font-size: 1.75rem;
+        }
+        
+        .skill-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        
+        .skill-item {
+            padding: 0.75rem;
+            background: var(--bg-section);
+            border-radius: 8px;
+            font-weight: 500;
+            color: var(--text-medium);
+            transition: all 0.3s ease;
+        }
+        
+        .skill-item:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        /* Opportunities Section */
+        .opportunities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .opportunity-card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .opportunity-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+        
+        .opportunity-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .opportunity-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+        
+        .opportunity-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .opportunity-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 0.75rem;
+        }
+        
+        .opportunity-description {
+            color: var(--text-medium);
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+        
+        /* Contact Section */
+        #contact {
+            background: var(--bg-section);
+        }
+        
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .contact-text {
+            font-size: 1.1rem;
+            color: var(--text-medium);
+            line-height: 1.8;
+            margin-bottom: 3rem;
+        }
+        
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        
+        .contact-method {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            padding: 2rem;
+            background: var(--bg-card);
+            border-radius: 15px;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: var(--text-dark);
+        }
+        
+        .contact-method:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary);
+        }
+        
+        .contact-icon {
+            font-size: 2.5rem;
+        }
+        
+        .contact-details strong {
+            display: block;
+            color: var(--text-dark);
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        
+        .contact-details span {
+            color: var(--text-medium);
+            font-size: 0.95rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+        
+        .social-link {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--bg-card);
+            border: 2px solid var(--border);
+            border-radius: 15px;
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+        
+        footer p {
+            opacity: 0.8;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            section {
+                padding: 4rem 1.5rem;
+            }
+            
+            .hero {
+                padding: 6rem 1.5rem 3rem;
+            }
+            
+            .hero-cta {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .timeline {
+                padding-left: 2rem;
+            }
+            
+            .timeline-item {
+                padding-left: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">LM</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#opportunities">Open To</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    Open to Work
+                </div>
+                <h1>
+                    Hi, I'm <span class="highlight">Lulyta Milasari</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Customer Experience professional with 3+ years in e-commerce operations and quality evaluation. 
+                    Proven expertise in high-volume customer support, dispute resolution, and audio quality assessment. 
+                    Seeking opportunities in Customer Service, Operations, Quality Assurance, or related fields.
+                </p>
+                <div class="hero-tags">
+                    <span class="tag">Customer Experience</span>
+                    <span class="tag">Quality Assurance</span>
+                    <span class="tag">Operations</span>
+                    <span class="tag">E-commerce</span>
+                    <span class="tag">AI Evaluation</span>
+                </div>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        Get In Touch
+                        <span>→</span>
+                    </a>
+                    <a href="#experience" class="btn btn-secondary">
+                        View Experience
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">3.5+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">80-150</div>
+                <div class="stat-label">Daily Cases Handled</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">1,000+</div>
+                <div class="stat-label">Peak Daily Engagements</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">2x</div>
+                <div class="stat-label">Best Agent Awards</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="section-header">
+            <span class="section-label">My Journey</span>
+            <h2 class="section-title">Professional Experience</h2>
+            <p class="section-description">
+                From customer service to quality evaluation, I bring diverse experience 
+                in operations, dispute resolution, and quality assurance.
+            </p>
+        </div>
+        
+        <div class="experience-tabs">
+            <button class="tab-btn active" onclick="showExperience('all')">All Experience</button>
+            <button class="tab-btn" onclick="showExperience('ecommerce')">E-commerce</button>
+            <button class="tab-btn" onclick="showExperience('ai')">AI & Quality</button>
+        </div>
+        
+        <div id="all-experience" class="experience-content active">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <div class="timeline-period">Nov 2024 - Jan 2025</div>
+                        <h3 class="timeline-title">Javanese Voice Selection & Dubbing Quality Evaluator</h3>
+                        <div class="timeline-company">VMEG.AI • Freelance (Upwork) • Remote</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Evaluated dubbed video content using 4-dimension framework: <strong>Consistency, Naturalness, Intent & Emotion, and Robustness</strong></li>
+                                <li>Selected top-performing voices from libraries of <strong>60-100+ candidates</strong> based on clarity, naturalness, and correct pronunciation</li>
+                                <li>Provided actionable feedback on vocabulary, word choice, pronunciation, and overall voice usability</li>
+                                <li>Ensured audio quality evaluation focused on speaker identity, prosody, pitch stability, emotional expression, and alignment with native speech patterns</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <div class="timeline-period">Feb 2021 - Dec 2023</div>
+                        <h3 class="timeline-title">Customer Service – Senior Analyst (Refund & Return / Dispute)</h3>
+                        <div class="timeline-company">PT Shopee International Indonesia • Jakarta Selatan</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Resolved <strong>80-120 refund and return cases daily</strong>, including undelivered items, damaged/defective products, incomplete orders, and non-functional items</li>
+                                <li>Conducted in-depth case investigations by reviewing customer evidence (photos, videos, transaction history)</li>
+                                <li>Acted as key liaison between buyers, sellers, and logistics teams to track shipments and returns</li>
+                                <li><strong>Handled Backlog Cases (Sept - Dec 2023):</strong> Managed the most complex, high-value, and high-complaint cases with extended resolution timelines requiring advanced analysis</li>
+                                <li>Ensured compliance with internal policies and SLA while maintaining high customer satisfaction</li>
+                                <li>Collaborated with Marketing team to provide compensation solutions including voucher offerings</li>
+                                <li>Utilized Salesforce and Shopee CS/DMS (Direct Management System) to manage and monitor cases</li>
+                                <li><strong>Achievement:</strong> Runner-up Best Agent (Jan 2022)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <div class="timeline-period">Jun 2020 - Feb 2021</div>
+                        <h3 class="timeline-title">Customer Service – Social Media Analyst</h3>
+                        <div class="timeline-company">PT Shopee International Indonesia • Jakarta Selatan</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Managed <strong>110-150 daily customer cases</strong> across social media platforms (Instagram, Twitter/X, Facebook, YouTube, Google Business Profile) and app store reviews</li>
+                                <li>Handled high-volume periods during major campaigns (9.9, 10.10, 11.11, 12.12) with <strong>up to 1,000+ daily engagements</strong></li>
+                                <li>Utilized Salesforce CRM for comprehensive case tracking, logging, and resolution</li>
+                                <li>Collaborated cross-functionally with Logistics, Fraud, Payment Processing, Dispute, Marketing, and Business Development teams</li>
+                                <li>Supported marketing initiatives including voucher distribution and giveaway campaigns</li>
+                                <li><strong>Achievement:</strong> Best Agent CCS Division (Nov-Dec 2020)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="ecommerce-experience" class="experience-content">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <div class="timeline-period">Feb 2021 - Dec 2023</div>
+                        <h3 class="timeline-title">Customer Service – Senior Analyst (Refund & Return / Dispute)</h3>
+                        <div class="timeline-company">PT Shopee International Indonesia • Jakarta Selatan</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Resolved <strong>80-120 refund and return cases daily</strong>, including undelivered items, damaged/defective products, incomplete orders, and non-functional items</li>
+                                <li>Conducted in-depth case investigations by reviewing customer evidence (photos, videos, transaction history)</li>
+                                <li>Acted as key liaison between buyers, sellers, and logistics teams to track shipments and returns</li>
+                                <li><strong>Handled Backlog Cases (Sept - Dec 2023):</strong> Managed the most complex, high-value, and high-complaint cases with extended resolution timelines requiring advanced analysis</li>
+                                <li>Ensured compliance with internal policies and SLA while maintaining high customer satisfaction</li>
+                                <li>Collaborated with Marketing team to provide compensation solutions including voucher offerings</li>
+                                <li>Utilized Salesforce and Shopee CS/DMS (Direct Management System) to manage and monitor cases</li>
+                                <li><strong>Achievement:</strong> Runner-up Best Agent (Jan 2022)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <div class="timeline-period">Jun 2020 - Feb 2021</div>
+                        <h3 class="timeline-title">Customer Service – Social Media Analyst</h3>
+                        <div class="timeline-company">PT Shopee International Indonesia • Jakarta Selatan</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Managed <strong>110-150 daily customer cases</strong> across social media platforms (Instagram, Twitter/X, Facebook, YouTube, Google Business Profile) and app store reviews</li>
+                                <li>Handled high-volume periods during major campaigns (9.9, 10.10, 11.11, 12.12) with <strong>up to 1,000+ daily engagements</strong></li>
+                                <li>Utilized Salesforce CRM for comprehensive case tracking, logging, and resolution</li>
+                                <li>Collaborated cross-functionally with Logistics, Fraud, Payment Processing, Dispute, Marketing, and Business Development teams</li>
+                                <li>Supported marketing initiatives including voucher distribution and giveaway campaigns</li>
+                                <li><strong>Achievement:</strong> Best Agent CCS Division (Nov-Dec 2020)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="ai-experience" class="experience-content">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <div class="timeline-period">Nov 2024 - Jan 2025</div>
+                        <h3 class="timeline-title">Javanese Voice Selection & Dubbing Quality Evaluator</h3>
+                        <div class="timeline-company">VMEG.AI • Freelance (Upwork) • Remote</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Evaluated dubbed video content using 4-dimension framework: <strong>Consistency, Naturalness, Intent & Emotion, and Robustness</strong></li>
+                                <li>Selected top-performing voices from libraries of <strong>60-100+ candidates</strong> based on clarity, naturalness, and correct pronunciation</li>
+                                <li>Provided actionable feedback on vocabulary, word choice, pronunciation, and overall voice usability</li>
+                                <li>Ensured audio quality evaluation focused on speaker identity, prosody, pitch stability, emotional expression, and alignment with native speech patterns</li>
+                                <li>Monitored post-translation accents and audio-video alignment issues to maintain professional standards</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="section-header">
+            <span class="section-label">What I Bring</span>
+            <h2 class="section-title">Skills & Expertise</h2>
+        </div>
+        
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>
+                    <span class="skill-category-icon">💼</span>
+                    Customer Service & Operations
+                </h3>
+                <div class="skill-list">
+                    <div class="skill-item">High-Volume Case Management</div>
+                    <div class="skill-item">Dispute Resolution</div>
+                    <div class="skill-item">Complaint Handling</div>
+                    <div class="skill-item">SLA Compliance</div>
+                    <div class="skill-item">Cross-functional Collaboration</div>
+                    <div class="skill-item">Customer Satisfaction</div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>
+                    <span class="skill-category-icon">🎯</span>
+                    Quality Assurance & Analysis
+                </h3>
+                <div class="skill-list">
+                    <div class="skill-item">Audio Quality Evaluation</div>
+                    <div class="skill-item">Voice Assessment</div>
+                    <div class="skill-item">Accent Recognition</div>
+                    <div class="skill-item">Data Analysis</div>
+                    <div class="skill-item">Problem Solving</div>
+                    <div class="skill-item">Attention to Detail</div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>
+                    <span class="skill-category-icon">🛠️</span>
+                    Technical Skills
+                </h3>
+                <div class="skill-list">
+                    <div class="skill-item">Salesforce CRM</div>
+                    <div class="skill-item">Shopee DMS</div>
+                    <div class="skill-item">Social Media Management</div>
+                    <div class="skill-item">Google Workspace</div>
+                    <div class="skill-item">Microsoft Office</div>
+                    <div class="skill-item">Remote Work Tools</div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>
+                    <span class="skill-category-icon">🌐</span>
+                    Languages & Communication
+                </h3>
+                <div class="skill-list">
+                    <div class="skill-item">Indonesian (Native)</div>
+                    <div class="skill-item">Javanese (Fluent)</div>
+                    <div class="skill-item">English (Professional)</div>
+                    <div class="skill-item">Written Communication</div>
+                    <div class="skill-item">Verbal Communication</div>
+                    <div class="skill-item">Active Listening</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opportunities Section -->
+    <section id="opportunities">
+        <div class="section-header">
+            <span class="section-label">Open To Work</span>
+            <h2 class="section-title">Seeking Opportunities In</h2>
+            <p class="section-description">
+                I'm actively looking for roles where I can leverage my customer experience, 
+                quality assurance expertise, and operational skills to drive excellence.
+            </p>
+        </div>
+        
+        <div class="opportunities-grid">
+            <div class="opportunity-card">
+                <div class="opportunity-icon">💬</div>
+                <h3 class="opportunity-title">Customer Service</h3>
+                <p class="opportunity-description">
+                    Customer Support Specialist, Customer Service Representative, Customer Success Associate, 
+                    or similar roles requiring high-volume case handling and customer satisfaction focus.
+                </p>
+            </div>
+            
+            <div class="opportunity-card">
+                <div class="opportunity-icon">🎯</div>
+                <h3 class="opportunity-title">Quality Assurance</h3>
+                <p class="opportunity-description">
+                    Quality Analyst, QA Specialist, Audio Evaluator, Content Reviewer, or roles focused 
+                    on maintaining high standards and evaluation frameworks.
+                </p>
+            </div>
+            
+            <div class="opportunity-card">
+                <div class="opportunity-icon">⚙️</div>
+                <h3 class="opportunity-title">Operations</h3>
+                <p class="opportunity-description">
+                    Operations Specialist, Process Coordinator, Operations Associate, or roles involving 
+                    workflow optimization and cross-functional collaboration.
+                </p>
+            </div>
+            
+            <div class="opportunity-card">
+                <div class="opportunity-icon">📊</div>
+                <h3 class="opportunity-title">Data & Analysis</h3>
+                <p class="opportunity-description">
+                    Data Analyst, Business Analyst, Operations Analyst, or positions requiring analytical 
+                    thinking and data-driven decision making.
+                </p>
+            </div>
+            
+            <div class="opportunity-card">
+                <div class="opportunity-icon">🛍️</div>
+                <h3 class="opportunity-title">E-commerce</h3>
+                <p class="opportunity-description">
+                    E-commerce Operations, Marketplace Management, Store Operations, or roles within 
+                    online retail and platform management.
+                </p>
+            </div>
+            
+            <div class="opportunity-card">
+                <div class="opportunity-icon">🤖</div>
+                <h3 class="opportunity-title">AI & Localization</h3>
+                <p class="opportunity-description">
+                    AI Training, Voice Evaluation, Linguistic Analysis, Translation Review, or projects 
+                    involving Indonesian language and cultural expertise.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-header">
+            <span class="section-label">Let's Connect</span>
+            <h2 class="section-title">Get In Touch</h2>
+        </div>
+        
+        <div class="contact-content">
+            <p class="contact-text">
+                I'm actively seeking new opportunities and would love to discuss how my experience 
+                in customer service, operations, and quality assurance can add value to your team. 
+                Whether you have a position to discuss or just want to connect, feel free to reach out!
+            </p>
+            
+            <div class="contact-methods">
+                <a href="mailto:lulyta.milasari@gmail.com" class="contact-method">
+                    <span class="contact-icon">📧</span>
+                    <div class="contact-details">
+                        <strong>Email</strong>
+                        <span>lulyta.milasari@gmail.com</span>
+                    </div>
+                </a>
+                
+                <a href="https://www.linkedin.com/in/lulyta-milasari" class="contact-method" target="_blank">
+                    <span class="contact-icon">💼</span>
+                    <div class="contact-details">
+                        <strong>LinkedIn</strong>
+                        <span>linkedin.com/in/lulyta-milasari</span>
+                    </div>
+                </a>
+                
+                <a href="https://github.com/lulytams" class="contact-method" target="_blank">
+                    <span class="contact-icon">💻</span>
+                    <div class="contact-details">
+                        <strong>GitHub</strong>
+                        <span>github.com/lulytams</span>
+                    </div>
+                </a>
+            </div>
+            
+            <div style="margin-top: 2rem; padding: 2rem; background: var(--bg-card); border-radius: 15px; border: 1px solid var(--border); text-align: left;">
+                <h4 style="font-size: 1.25rem; font-weight: 700; color: var(--text-dark); margin-bottom: 1rem;">
+                    📍 Based in Jakarta, Indonesia
+                </h4>
+                <p style="color: var(--text-medium); line-height: 1.7; margin-bottom: 1rem;">
+                    Open to remote work, hybrid arrangements, or on-site positions in the Jakarta area. 
+                    Experienced in remote collaboration with flexible working hours to accommodate different time zones.
+                </p>
+                <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem;">
+                    <div style="flex: 1; min-width: 200px;">
+                        <strong style="color: var(--text-dark);">Work Preferences:</strong>
+                        <p style="color: var(--text-light); font-size: 0.9rem; margin-top: 0.25rem;">Remote • Hybrid • On-site</p>
+                    </div>
+                    <div style="flex: 1; min-width: 200px;">
+                        <strong style="color: var(--text-dark);">Availability:</strong>
+                        <p style="color: var(--text-light); font-size: 0.9rem; margin-top: 0.25rem;">Immediately Available</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="social-links" style="margin-top: 2rem;">
+                <a href="https://www.linkedin.com/in/lulyta-milasari" class="social-link" target="_blank">in</a>
+                <a href="https://github.com/lulytams" class="social-link" target="_blank">gh</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Lulyta Milasari. Ready to bring excellence to your team.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        function showExperience(type) {
+            // Hide all content
+            document.querySelectorAll('.experience-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Show selected content
+            if (type === 'all') {
+                document.getElementById('all-experience').classList.add('active');
+            } else if (type === 'ecommerce') {
+                document.getElementById('ecommerce-experience').classList.add('active');
+            } else if (type === 'ai') {
+                document.getElementById('ai-experience').classList.add('active');
+            }
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+        }
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
